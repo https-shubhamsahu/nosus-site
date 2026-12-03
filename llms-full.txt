@@ -188,6 +188,7 @@ NO SUS profiles:
 - StartupBase: https://startupbase.io/products/no-sus
 - Startup Fame: https://startupfa.me/s/no-sus
 - Fazier: https://fazier.com/launches/no-sus
+- Wikidata: https://www.wikidata.org/entity/Q142246289
 
 ## Research
 
