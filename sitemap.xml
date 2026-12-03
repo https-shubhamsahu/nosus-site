@@ -15,7 +15,7 @@
 </url>
 <url>
 <loc>https://nosus.foo/alternatives/</loc>
-<lastmod>2026-11-12</lastmod>
+<lastmod>2026-12-02</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -172,7 +172,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/compare/privnote/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/compare/privnote/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/compare/privnote/" />
-<lastmod>2026-11-08</lastmod>
+<lastmod>2026-12-02</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -236,12 +236,12 @@
 </url>
 <url>
 <loc>https://nosus.foo/alternatives/onetimesecret/</loc>
-<lastmod>2026-10-20</lastmod>
+<lastmod>2026-12-02</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://nosus.foo/alternatives/yopass/</loc>
-<lastmod>2026-10-20</lastmod>
+<lastmod>2026-12-02</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -393,8 +393,20 @@
 </url>
 <url>
 <loc>https://nosus.foo/blog/</loc>
-<lastmod>2026-11-12</lastmod>
+<lastmod>2026-12-02</lastmod>
 <changefreq>weekly</changefreq>
+</url>
+<url>
+<loc>https://nosus.foo/blog/dpdp-act-checklist-for-small-business/</loc>
+<lastmod>2026-12-02</lastmod>
+</url>
+<url>
+<loc>https://nosus.foo/blog/best-self-destructing-message-apps/</loc>
+<lastmod>2026-12-02</lastmod>
+</url>
+<url>
+<loc>https://nosus.foo/blog/self-destructing-note-tools-compared/</loc>
+<lastmod>2026-12-02</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/blog/best-file-sharing-sites-without-login/</loc>
@@ -414,14 +426,6 @@
 <url>
 <loc>https://nosus.foo/blog/upi-scams-how-they-work/</loc>
 <lastmod>2026-11-08</lastmod>
-</url>
-<url>
-<loc>https://nosus.foo/blog/best-self-destructing-message-apps/</loc>
-<lastmod>2026-11-08</lastmod>
-</url>
-<url>
-<loc>https://nosus.foo/blog/dpdp-act-checklist-for-small-business/</loc>
-<lastmod>2026-11-01</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/blog/dpdp-act-for-ca-firms/</loc>
@@ -494,10 +498,6 @@
 </url>
 <url>
 <loc>https://nosus.foo/blog/telegram-secret-chat-vs-whatsapp-disappearing-messages/</loc>
-<lastmod>2026-10-20</lastmod>
-</url>
-<url>
-<loc>https://nosus.foo/blog/self-destructing-note-tools-compared/</loc>
 <lastmod>2026-10-20</lastmod>
 </url>
 <url>

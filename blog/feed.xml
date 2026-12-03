@@ -6,7 +6,34 @@
     <description>Privacy guides and news: sharing documents, passwords and IDs safely, borrowed computers, and what changed this week.</description>
     <language>en</language>
     <atom:link href="https://nosus.foo/blog/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Thu, 12 Nov 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>DPDP Act Checklist for Small Businesses in India (2027)</title>
+      <link>https://nosus.foo/blog/dpdp-act-checklist-for-small-business/</link>
+      <!-- The guid stays slash-free so readers do not show every post again. -->
+      <guid isPermaLink="true">https://nosus.foo/blog/dpdp-act-checklist-for-small-business</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Guide</category>
+      <description>Any business that keeps personal data of customers, staff or candidates in digital form is a Data Fiduciary under India's DPDP Act, whatever its size; there is no turnover or headcount threshold and no small-business exemption has been notified. The main duties (notice, security safeguards, breach reporting, erasure, a published contact person) and the penalties start in mid-May 2027, 18 months after the Rules were published on 13 November 2025. A small business can get ready in 12 steps: map the data, cut what it doesn't need, write a notice, lock down access, keep logs, sign vendor contracts, set deletion dates and write a breach plan.</description>
+    </item>
+    <item>
+      <title>Which Apps Have Disappearing Messages? 8 Compared (2027)</title>
+      <link>https://nosus.foo/blog/best-self-destructing-message-apps/</link>
+      <!-- The guid stays slash-free so readers do not show every post again. -->
+      <guid isPermaLink="true">https://nosus.foo/blog/best-self-destructing-message-apps</guid>
+      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Comparison</category>
+      <description>For a conversation, Signal has the most honest disappearing messages and Telegram secret chats are a close second. For a single photo, WhatsApp view once is the easiest. For a password or file that should never sit in a chat, use a one-time link tool: Yopass for open code, Privnote for the simplest note, NO SUS Burn for files up to 50 MB with no account. None of them can stop a camera pointed at the screen.</description>
+    </item>
+    <item>
+      <title>Self-Destructing Note Tools Compared: 6 Picks (2027)</title>
+      <link>https://nosus.foo/blog/self-destructing-note-tools-compared/</link>
+      <!-- The guid stays slash-free so readers do not show every post again. -->
+      <guid isPermaLink="true">https://nosus.foo/blog/self-destructing-note-tools-compared</guid>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Comparison</category>
+      <description>Privnote, Yopass and PrivateBin encrypt your note in the browser and need no account, while Onetime Secret encrypts on its own server but is open source and ad-free. Bitwarden Send gives the most control over expiry and views and handles files up to 500 MB, but the sender needs an account, and Premium for files. For a single password, any browser-encrypting tool works; pick Yopass or PrivateBin if you want code you can audit or host yourself.</description>
+    </item>
     <item>
       <title>Best File Sharing Sites Without Login: 9 Compared (2026)</title>
       <link>https://nosus.foo/blog/best-file-sharing-sites-without-login/</link>
@@ -42,24 +69,6 @@
       <pubDate>Sun, 08 Nov 2026 00:00:00 GMT</pubDate>
       <category>Guide</category>
       <description>UPI has real protections: your account is tied to your mobile number and your phone, and every payment needs your UPI PIN. So the UPI tricks the RBI describes get you to type that PIN yourself, on a QR code, a payment request or a fake refund, or to hand it over. Receiving money never needs a PIN. If money has gone, call 1930 and your bank straight away.</description>
-    </item>
-    <item>
-      <title>Which Apps Have Disappearing Messages? 8 Compared (2026)</title>
-      <link>https://nosus.foo/blog/best-self-destructing-message-apps/</link>
-      <!-- The guid stays slash-free so readers do not show every post again. -->
-      <guid isPermaLink="true">https://nosus.foo/blog/best-self-destructing-message-apps</guid>
-      <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Comparison</category>
-      <description>For a conversation, Signal has the most honest disappearing messages and Telegram secret chats are a close second. For a single photo, WhatsApp view once is the easiest. For a password or file that should never sit in a chat, use a one-time link tool: Yopass for open code, Privnote for the simplest note, NO SUS Burn for files up to 50 MB with no account. None of them can stop a camera pointed at the screen.</description>
-    </item>
-    <item>
-      <title>DPDP Act Checklist for Small Businesses in India (2026)</title>
-      <link>https://nosus.foo/blog/dpdp-act-checklist-for-small-business/</link>
-      <!-- The guid stays slash-free so readers do not show every post again. -->
-      <guid isPermaLink="true">https://nosus.foo/blog/dpdp-act-checklist-for-small-business</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
-      <category>Guide</category>
-      <description>Any business that keeps personal data of customers, staff or candidates in digital form is a Data Fiduciary under India's DPDP Act, whatever its size; there is no turnover or headcount threshold and no small-business exemption has been notified. The main duties (notice, security safeguards, breach reporting, erasure, a published contact person) and the penalties start in mid-May 2027, 18 months after the Rules were published on 13 November 2025. A small business can get ready in 12 steps: map the data, cut what it doesn't need, write a notice, lock down access, keep logs, sign vendor contracts, set deletion dates and write a breach plan.</description>
     </item>
     <item>
       <title>DPDP Act for CA Firms: A Client Data Checklist</title>
@@ -206,15 +215,6 @@
       <description>WhatsApp encrypts every personal chat end to end by default and adds optional disappearing messages. Telegram encrypts end to end only in secret chats, which are one-to-one, tied to one device and need to be started by hand; normal Telegram chats are stored encrypted on Telegram's servers. Both let the other person keep a copy, because neither can block a camera, and a WhatsApp backup, forward or quoted reply can outlive its timer.</description>
     </item>
     <item>
-      <title>Self-Destructing Note Tools Compared: 6 Picks (Oct 2026)</title>
-      <link>https://nosus.foo/blog/self-destructing-note-tools-compared/</link>
-      <!-- The guid stays slash-free so readers do not show every post again. -->
-      <guid isPermaLink="true">https://nosus.foo/blog/self-destructing-note-tools-compared</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Comparison</category>
-      <description>Privnote, Yopass and PrivateBin encrypt your note in the browser and need no account, while Onetime Secret encrypts on its own server but is open source and ad-free. Bitwarden Send gives the most control over expiry and views and handles files up to 500 MB, but the sender needs an account, and Premium for files. For a single password, any browser-encrypting tool works; pick Yopass or PrivateBin if you want code you can audit or host yourself.</description>
-    </item>
-    <item>
       <title>What Is a Canary Trap? How Reworded Copies Catch a Leaker</title>
       <link>https://nosus.foo/blog/what-is-a-canary-trap/</link>
       <!-- The guid stays slash-free so readers do not show every post again. -->
@@ -260,7 +260,7 @@
       <description>Inside the app, yes: the message is deleted from both phones when the timer ends. Outside the app, no: a screenshot (on most apps), a photo taken with another phone, a quoted reply, a backup made earlier or a notification preview can all outlive it. Disappearing messages shrink the trail on your devices; they do not stop a recipient who wants to keep a copy.</description>
     </item>
     <item>
-      <title>Google Account Security Checkup: A 10-Minute Guide (Oct 2026)</title>
+      <title>Google Account Security Checkup: A 10-Minute Guide (2027)</title>
       <link>https://nosus.foo/blog/google-account-security-checkup/</link>
       <!-- The guid stays slash-free so readers do not show every post again. -->
       <guid isPermaLink="true">https://nosus.foo/blog/google-account-security-checkup</guid>
