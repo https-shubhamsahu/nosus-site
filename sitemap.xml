@@ -5,7 +5,7 @@
 <image:image>
 <image:loc>https://nosus.foo/founder.webp</image:loc>
 </image:image>
-<lastmod>2026-11-28</lastmod>
+<lastmod>2026-12-03</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
@@ -620,7 +620,7 @@
 </url>
 <url>
 <loc>https://nosus.foo/privacy.html</loc>
-<lastmod>2026-11-28</lastmod>
+<lastmod>2026-12-03</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/terms.html</loc>
