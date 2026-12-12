@@ -1,0 +1,8 @@
+:HL["/_next/static/chunks/1tdrvm1la98if.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/chunks/11m90_u586y9x.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"self-destructing-photo-meaning","h":96,"c":"$Q3"}]]
+1:[["children",{"s":"hi","h":64,"c":"$Q2"}]]
+0:{"b":"JP7Hp3Jmz-0OJTO13Kl_t","t":{"t":{"s":"","h":16,"c":"$Q1"}}}

@@ -1,0 +1,10 @@
+:HL["/_next/static/chunks/1tdrvm1la98if.css","style"]
+:HL["/_next/static/chunks/13u_tgpqr3ssu.css","style"]
+:HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/7c42b85337e0c4bb-s.p.012bmydply3go.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"slug","t":"d","k":"instagram-par-one-time-photo-kaise-bheje","s":[]},"h":65632,"c":"$Q4"}]]
+2:[["children",{"s":"blog","h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"hi","h":131136,"c":"$Q2"}]]
+0:{"b":"JP7Hp3Jmz-0OJTO13Kl_t","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

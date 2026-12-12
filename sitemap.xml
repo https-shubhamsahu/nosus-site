@@ -231,6 +231,9 @@
 </url>
 <url>
 <loc>https://nosus.foo/self-destructing-photo-meaning/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/self-destructing-photo-meaning/" />
+<xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/self-destructing-photo-meaning/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/self-destructing-photo-meaning/" />
 <lastmod>2026-10-23</lastmod>
 <priority>0.8</priority>
 </url>
@@ -381,8 +384,16 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://nosus.foo/hi/self-destructing-photo-meaning/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/self-destructing-photo-meaning/" />
+<xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/self-destructing-photo-meaning/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/self-destructing-photo-meaning/" />
+<lastmod>2026-12-13</lastmod>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://nosus.foo/hi/</loc>
-<lastmod>2026-11-28</lastmod>
+<lastmod>2026-12-13</lastmod>
 <priority>0.6</priority>
 </url>
 <url>
@@ -578,8 +589,12 @@
 <lastmod>2026-10-23</lastmod>
 </url>
 <url>
+<loc>https://nosus.foo/hi/blog/instagram-par-one-time-photo-kaise-bheje/</loc>
+<lastmod>2026-12-13</lastmod>
+</url>
+<url>
 <loc>https://nosus.foo/hi/blog/one-time-view-photo-kaise-bheje/</loc>
-<lastmod>2026-11-01</lastmod>
+<lastmod>2026-12-13</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/hi/blog/online-fraud-ho-jaye-to-kya-kare/</loc>
