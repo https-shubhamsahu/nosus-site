@@ -48,7 +48,7 @@ Web app (any phone or computer, iPhone included): https://app.nosus.foo/. Native
 
 ## Comparisons
 
-- [Privnote Alternatives 2027: 6 Free Tools for Text and Photos](https://nosus.foo/compare/privnote/)
+- [NO SUS vs Privnote 2027: Notes, Photos, PDFs That Open Once](https://nosus.foo/compare/privnote/)
 - [DocSend Alternative for Individuals: NO SUS vs DocSend](https://nosus.foo/compare/docsend/)
 - [Onetime Secret Alternative: NO SUS vs Onetime Secret (2027)](https://nosus.foo/alternatives/onetimesecret/)
 - [Yopass Alternative: NO SUS vs Yopass, Compared Fairly (2027)](https://nosus.foo/alternatives/yopass/)
@@ -73,7 +73,7 @@ Web app (any phone or computer, iPhone included): https://app.nosus.foo/. Native
 - [बिना Login File कैसे भेजें: Free, बिना Account](https://nosus.foo/hi/send-file-without-login/)
 - [Password सुरक्षित तरीके से कैसे भेजें: Free Link](https://nosus.foo/hi/send-password-securely/)
 - [One-Time Link बनाएँ: Free, बिना Account, Encrypted](https://nosus.foo/hi/one-time-link/)
-- [Privnote Alternative: NO SUS बनाम Privnote, आमने-सामने](https://nosus.foo/hi/compare/privnote/)
+- [NO SUS बनाम Privnote: आमने-सामने, कौन कब बेहतर है](https://nosus.foo/hi/compare/privnote/)
 - [Disappearing / Self Destructing Message का मतलब हिंदी में](https://nosus.foo/hi/self-destructing-message-meaning/)
 - [खुद मिटने वाली फ़ोटो: Self Destructing Photo का हिंदी मतलब](https://nosus.foo/hi/self-destructing-photo-meaning/)
 - [Aadhar Card Share Karna Chahiye Ya Nahi? Safe Tarika (2027)](https://nosus.foo/hi/blog/aadhar-card-share-karna-chahiye-ya-nahi/)
@@ -92,7 +92,7 @@ Web app (any phone or computer, iPhone included): https://app.nosus.foo/. Native
 
 - [DPDP Act Checklist for Small Businesses (2027)](https://nosus.foo/blog/dpdp-act-checklist-for-small-business/)
 - [Which Apps Have Disappearing Messages? 8 Compared (2027)](https://nosus.foo/blog/best-self-destructing-message-apps/)
-- [Self-Destructing Note Tools Compared: 6 Picks (2027)](https://nosus.foo/blog/self-destructing-note-tools-compared/)
+- [Privnote Alternatives 2027: 5 Self-Destructing Note Tools](https://nosus.foo/blog/self-destructing-note-tools-compared/)
 - [File Sharing Without Login: 9 Free Sites Compared (2026)](https://nosus.foo/blog/best-file-sharing-sites-without-login/)
 - [Scammed Online? How to Complain and Try to Get Money Back](https://nosus.foo/blog/got-scammed-online-what-to-do/)
 - [Is This a Scam? How to Check a Message, Call or Link](https://nosus.foo/blog/how-to-check-if-a-message-is-a-scam/)
