@@ -6,15 +6,15 @@
     <description>Privacy guides and news: sharing documents, passwords and IDs safely, borrowed computers, and what changed this week.</description>
     <language>en</language>
     <atom:link href="https://nosus.foo/blog/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
-      <title>DPDP Act Checklist for Small Businesses in India (2027)</title>
-      <link>https://nosus.foo/blog/dpdp-act-checklist-for-small-business/</link>
+      <title>Is It Safe to Share Your PAN Card? When to Say Yes, and How</title>
+      <link>https://nosus.foo/blog/is-it-safe-to-share-pan-card/</link>
       <!-- The guid stays slash-free so readers do not show every post again. -->
-      <guid isPermaLink="true">https://nosus.foo/blog/dpdp-act-checklist-for-small-business</guid>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://nosus.foo/blog/is-it-safe-to-share-pan-card</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
       <category>Guide</category>
-      <description>Any business that keeps personal data of customers, staff or candidates in digital form is a Data Fiduciary under India's DPDP Act, whatever its size; there is no turnover or headcount threshold and no small-business exemption has been notified. The main duties (notice, security safeguards, breach reporting, erasure, a published contact person) and the penalties start in mid-May 2027, 18 months after the Rules were published on 13 November 2025. A small business can get ready in 12 steps: map the data, cut what it doesn't need, write a notice, lock down access, keep logs, sign vendor contracts, set deletion dates and write a breach plan.</description>
+      <description>Usually yes, when a real transaction needs it. PAN has to be quoted for a fixed list of bank, property and big-ticket deals, so the number itself isn't a secret. The risk is a full copy, with your photo, date of birth and signature, in the hands of someone who applies for credit in your name. Share it only when a deal needs it, write the purpose on the copy, and check your Annual Information Statement and credit report for anything you don't recognise.</description>
     </item>
     <item>
       <title>Which Apps Have Disappearing Messages? 8 Compared (2027)</title>
@@ -24,6 +24,24 @@
       <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
       <category>Comparison</category>
       <description>For a conversation, Signal has the most honest disappearing messages and Telegram secret chats are a close second. For a single photo, WhatsApp view once is the easiest. For a password or file that should never sit in a chat, use a one-time link tool: Yopass for open code, Privnote for the simplest note, NO SUS Burn for files up to 50 MB with no account. None of them can stop a camera pointed at the screen.</description>
+    </item>
+    <item>
+      <title>How to Share an Aadhaar Copy Safely (and Your PAN) in 2026</title>
+      <link>https://nosus.foo/blog/how-to-share-aadhaar-copy-safely/</link>
+      <!-- The guid stays slash-free so readers do not show every post again. -->
+      <guid isPermaLink="true">https://nosus.foo/blog/how-to-share-aadhaar-copy-safely</guid>
+      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Guide</category>
+      <description>Don't hand over a plain, full-number photocopy. In December 2026 the safer options are UIDAI's new Aadhaar app, which shares only the fields a QR request asks for, a masked e-Aadhaar that shows just the last four digits, an offline e-KYC file, or DigiLocker. Mark any copy you do give with its purpose and date, then lock your biometrics and check your authentication history.</description>
+    </item>
+    <item>
+      <title>DPDP Act Checklist for Small Businesses in India (2027)</title>
+      <link>https://nosus.foo/blog/dpdp-act-checklist-for-small-business/</link>
+      <!-- The guid stays slash-free so readers do not show every post again. -->
+      <guid isPermaLink="true">https://nosus.foo/blog/dpdp-act-checklist-for-small-business</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 GMT</pubDate>
+      <category>Guide</category>
+      <description>Any business that keeps personal data of customers, staff or candidates in digital form is a Data Fiduciary under India's DPDP Act, whatever its size; there is no turnover or headcount threshold and no small-business exemption has been notified. The main duties (notice, security safeguards, breach reporting, erasure, a published contact person) and the penalties start in mid-May 2027, 18 months after the Rules were published on 13 November 2025. A small business can get ready in 12 steps: map the data, cut what it doesn't need, write a notice, lock down access, keep logs, sign vendor contracts, set deletion dates and write a breach plan.</description>
     </item>
     <item>
       <title>Privnote Alternatives 2027: 5 Self-Destructing Note Tools</title>
@@ -125,15 +143,6 @@
       <description>Don't type your Social Security number into a plain email or text message. The safest ways are the requester's own secure portal, a phone call to a number you looked up yourself, or handing it over in person. If it has to go in writing, use an end-to-end encrypted chat or a link that opens once, keep it out of any subject line, and delete the message afterwards.</description>
     </item>
     <item>
-      <title>Is It Safe to Share Your PAN Card? When to Say Yes, and How</title>
-      <link>https://nosus.foo/blog/is-it-safe-to-share-pan-card/</link>
-      <!-- The guid stays slash-free so readers do not show every post again. -->
-      <guid isPermaLink="true">https://nosus.foo/blog/is-it-safe-to-share-pan-card</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Guide</category>
-      <description>Usually yes, when a real transaction needs it. PAN is meant to be quoted to banks, employers, brokers and sellers of big-ticket items, so the number itself isn't a secret. The risk is a full copy, with your photo, date of birth and signature, in the hands of someone who applies for credit in your name. Share it only when a deal needs it, write the purpose on the copy, and check your Annual Information Statement and credit report for anything you don't recognise.</description>
-    </item>
-    <item>
       <title>Logged In on a Public Computer? Sign Out of Google Remotely</title>
       <link>https://nosus.foo/blog/logged-in-on-public-computer-what-to-do/</link>
       <!-- The guid stays slash-free so readers do not show every post again. -->
@@ -177,15 +186,6 @@
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
       <category>Comparison</category>
       <description>Partly. Gmail's confidential mode cuts off an email on a date you pick, and you can remove access sooner. Proton Mail deletes an email when its expiration time runs out, up to 28 days after sending. Classic Outlook's Expires after only strikes the message through; real expiry needs Microsoft's top business plans. None of them can promise to stop a screenshot, and none can stop a photo of the screen.</description>
-    </item>
-    <item>
-      <title>How to Share an Aadhaar Copy Safely (and Your PAN) in 2026</title>
-      <link>https://nosus.foo/blog/how-to-share-aadhaar-copy-safely/</link>
-      <!-- The guid stays slash-free so readers do not show every post again. -->
-      <guid isPermaLink="true">https://nosus.foo/blog/how-to-share-aadhaar-copy-safely</guid>
-      <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Guide</category>
-      <description>Don't hand over a plain, full-number photocopy. As of October 2026 the safer options are UIDAI's new Aadhaar app, which shares only the fields a QR request asks for, a masked e-Aadhaar that shows just the last four digits, an offline e-KYC file, or DigiLocker. Mark any copy you do give with its purpose and date, then lock your biometrics and check your authentication history.</description>
     </item>
     <item>
       <title>How to Send a PDF Securely: Gmail, Outlook and Free Options</title>

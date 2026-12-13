@@ -410,15 +410,26 @@
 </url>
 <url>
 <loc>https://nosus.foo/blog/</loc>
-<lastmod>2026-12-02</lastmod>
+<lastmod>2026-12-13</lastmod>
 <changefreq>weekly</changefreq>
 </url>
 <url>
-<loc>https://nosus.foo/blog/dpdp-act-checklist-for-small-business/</loc>
-<lastmod>2026-12-02</lastmod>
+<loc>https://nosus.foo/blog/is-it-safe-to-share-pan-card/</loc>
+<lastmod>2026-12-13</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/blog/best-self-destructing-message-apps/</loc>
+<lastmod>2026-12-13</lastmod>
+</url>
+<url>
+<loc>https://nosus.foo/blog/how-to-share-aadhaar-copy-safely/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/blog/how-to-share-aadhaar-copy-safely/" />
+<xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/blog/aadhar-card-share-karna-chahiye-ya-nahi/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/blog/how-to-share-aadhaar-copy-safely/" />
+<lastmod>2026-12-13</lastmod>
+</url>
+<url>
+<loc>https://nosus.foo/blog/dpdp-act-checklist-for-small-business/</loc>
 <lastmod>2026-12-02</lastmod>
 </url>
 <url>
@@ -475,10 +486,6 @@
 <lastmod>2026-10-23</lastmod>
 </url>
 <url>
-<loc>https://nosus.foo/blog/is-it-safe-to-share-pan-card/</loc>
-<lastmod>2026-10-23</lastmod>
-</url>
-<url>
 <loc>https://nosus.foo/blog/logged-in-on-public-computer-what-to-do/</loc>
 <lastmod>2026-10-23</lastmod>
 </url>
@@ -496,13 +503,6 @@
 </url>
 <url>
 <loc>https://nosus.foo/blog/self-destructing-email-gmail-outlook/</loc>
-<lastmod>2026-10-23</lastmod>
-</url>
-<url>
-<loc>https://nosus.foo/blog/how-to-share-aadhaar-copy-safely/</loc>
-<xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/blog/how-to-share-aadhaar-copy-safely/" />
-<xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/blog/aadhar-card-share-karna-chahiye-ya-nahi/" />
-<xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/blog/how-to-share-aadhaar-copy-safely/" />
 <lastmod>2026-10-23</lastmod>
 </url>
 <url>
