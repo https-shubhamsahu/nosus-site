@@ -2,10 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
 <loc>https://nosus.foo/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/" />
+<xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/" />
 <image:image>
 <image:loc>https://nosus.foo/founder.webp</image:loc>
 </image:image>
-<lastmod>2026-12-03</lastmod>
+<lastmod>2026-12-13</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
@@ -393,6 +396,9 @@
 </url>
 <url>
 <loc>https://nosus.foo/hi/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/" />
+<xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/" />
 <lastmod>2026-12-13</lastmod>
 <priority>0.6</priority>
 </url>
@@ -635,26 +641,26 @@
 </url>
 <url>
 <loc>https://nosus.foo/privacy.html</loc>
-<lastmod>2026-12-03</lastmod>
+<lastmod>2026-12-13</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/terms.html</loc>
-<lastmod>2026-11-28</lastmod>
+<lastmod>2026-12-13</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/account-deletion.html</loc>
-<lastmod>2026-11-01</lastmod>
+<lastmod>2026-12-13</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/refund.html</loc>
-<lastmod>2026-11-05</lastmod>
+<lastmod>2026-12-13</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/contact.html</loc>
-<lastmod>2026-11-05</lastmod>
+<lastmod>2026-12-13</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/report.html</loc>
-<lastmod>2026-11-06</lastmod>
+<lastmod>2026-12-13</lastmod>
 </url>
 </urlset>
