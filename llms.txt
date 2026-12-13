@@ -86,8 +86,13 @@ Web app (any phone or computer, iPhone included): https://app.nosus.foo/. Native
 
 ## Other languages (Português, Bahasa Indonesia, Español)
 
+- [Como enviar foto de visualização única em qualquer app](https://nosus.foo/pt/como-enviar-foto-visualizacao-unica/)
 - [Visualização única do WhatsApp: dá pra printar ou gravar?](https://nosus.foo/pt/foto-visualizacao-unica-whatsapp-print/)
+- [Tabela: quais apps bloqueiam print de visualização única](https://nosus.foo/pt/tabela-print-visualizacao-unica/)
 - [Foto Sekali Lihat WhatsApp Bisa Di-download atau Di-SS?](https://nosus.foo/id/foto-sekali-lihat-whatsapp/)
+- [Video Sekali Lihat WhatsApp: Bisa Disimpan atau Direkam?](https://nosus.foo/id/video-sekali-lihat-whatsapp/)
+- [Cómo enviar una foto de ver una vez en cualquier app](https://nosus.foo/es/como-enviar-foto-ver-una-vez/)
+- [Tabla: qué apps bloquean la captura de ver una vez](https://nosus.foo/es/tabla-captura-ver-una-vez/)
 - [¿Se puede hacer captura de "ver una vez" en WhatsApp?](https://nosus.foo/es/ver-una-vez-whatsapp-captura/)
 
 ## Blog articles

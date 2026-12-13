@@ -115,8 +115,13 @@ Every public page, from the sitemap, with its date and summary. Answer pages sta
 
 ## Other languages (Português, Bahasa Indonesia, Español)
 
+- [Como enviar foto de visualização única em qualquer app](https://nosus.foo/pt/como-enviar-foto-visualizacao-unica/) (updated 2026-12-13): Passo a passo no WhatsApp, Instagram, Messenger e Telegram, o que Snapchat e Signal fazem, e um link de uso único pra conversas sem o recurso.
 - [Visualização única do WhatsApp: dá pra printar ou gravar?](https://nosus.foo/pt/foto-visualizacao-unica-whatsapp-print/) (updated 2026-11-08): O WhatsApp bloqueia print e gravação de tela na visualização única, mas admite 2 brechas por onde a foto ainda vaza. Quais são, e o que fazer.
+- [Tabela: quais apps bloqueiam print de visualização única](https://nosus.foo/pt/tabela-print-visualizacao-unica/) (updated 2026-12-13): WhatsApp, Instagram, Messenger, Telegram, Snapchat e Signal: quais bloqueiam o print de visualização única, quais avisam e quais não fazem nada.
 - [Foto Sekali Lihat WhatsApp Bisa Di-download atau Di-SS?](https://nosus.foo/id/foto-sekali-lihat-whatsapp/) (updated 2026-11-08): WhatsApp memblokir download, save, dan screenshot foto sekali lihat, tapi mengakui 2 celah yang masih bisa membocorkannya. Apa saja, dan apa solusinya.
+- [Video Sekali Lihat WhatsApp: Bisa Disimpan atau Direkam?](https://nosus.foo/id/video-sekali-lihat-whatsapp/) (updated 2026-12-13): Video sekali lihat WhatsApp tidak bisa di-download, disimpan, atau direkam layar oleh penerima. Yang masih bisa: kamera HP lain dan audio pesan suara.
+- [Cómo enviar una foto de ver una vez en cualquier app](https://nosus.foo/es/como-enviar-foto-ver-una-vez/) (updated 2026-12-13): Pasos en WhatsApp, Instagram, Messenger y Telegram, qué hacen Snapchat y Signal, y un enlace de un solo uso para chats que no tienen la función.
+- [Tabla: qué apps bloquean la captura de ver una vez](https://nosus.foo/es/tabla-captura-ver-una-vez/) (updated 2026-12-13): WhatsApp, Instagram, Messenger, Telegram, Snapchat y Signal: cuáles bloquean la captura de un mensaje de ver una vez, cuáles avisan y cuáles no hacen nada.
 - [¿Se puede hacer captura de "ver una vez" en WhatsApp?](https://nosus.foo/es/ver-una-vez-whatsapp-captura/) (updated 2026-11-08): WhatsApp bloquea capturas y grabaciones de pantalla en fotos y videos de ver una vez, pero admite 2 formas en que aún se filtran. Cuáles son y qué hacer.
 
 ## Blog articles
