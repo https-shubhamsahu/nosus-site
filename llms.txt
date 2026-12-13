@@ -37,6 +37,8 @@ Web app (any phone or computer, iPhone included): https://app.nosus.foo/. Native
 - [Send Files Without Login or Sign-Up: Free, Encrypted](https://nosus.foo/send-file-without-login/)
 - [One-Time Password Link: Send a Password Securely, Free](https://nosus.foo/send-password-securely/)
 - [How to Send a View Once Photo on Any App (2026)](https://nosus.foo/send-view-once-photo/)
+- [Send a View Once Photo on Discord: What Works Instead](https://nosus.foo/send-view-once-photo-discord/)
+- [Send a PDF That Opens Once: Self-Destructing PDF Link](https://nosus.foo/send-pdf-that-opens-once/)
 - [Privnote for Photos: A One-Time View Photo Link](https://nosus.foo/one-time-view-photo-link/)
 - [How to Track Who Opened Your PDF (and When)](https://nosus.foo/track-who-opened-pdf/)
 - [PAN Card Misuse: How to Check, Report and Stop It](https://nosus.foo/pan-card-misuse/)
@@ -90,6 +92,11 @@ Web app (any phone or computer, iPhone included): https://app.nosus.foo/. Native
 
 ## Blog articles
 
+- [One-Time Download Link in Dropbox, OneDrive and S3](https://nosus.foo/blog/one-time-download-link-dropbox-onedrive-s3/)
+- [Self-Destructing Text Messages on iPhone and Android](https://nosus.foo/blog/self-destructing-text-messages-iphone-android/)
+- [Send a Photo That Disappears: iPhone, Android, Messenger](https://nosus.foo/blog/send-disappearing-photo-iphone-imessage/)
+- [Telegram Self-Destruct Photo: Can It Be Saved or Screenshot?](https://nosus.foo/blog/telegram-self-destruct-photo-save-screenshot/)
+- [WhatsApp View Once Photo Recovery: What Is Possible](https://nosus.foo/blog/whatsapp-view-once-photo-recovery/)
 - [Is It Safe to Share Your PAN Card? When to Say Yes, and How](https://nosus.foo/blog/is-it-safe-to-share-pan-card/)
 - [Which Apps Have Disappearing Messages? 8 Compared (2027)](https://nosus.foo/blog/best-self-destructing-message-apps/)
 - [How to Share an Aadhaar Copy Safely (and Your PAN) in 2026](https://nosus.foo/blog/how-to-share-aadhaar-copy-safely/)

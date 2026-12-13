@@ -8,6 +8,51 @@
     <atom:link href="https://nosus.foo/blog/feed.xml" rel="self" type="application/rss+xml" />
     <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
     <item>
+      <title>One-Time Download Link in Dropbox, OneDrive and S3</title>
+      <link>https://nosus.foo/blog/one-time-download-link-dropbox-onedrive-s3/</link>
+      <!-- The guid stays slash-free so readers do not show every post again. -->
+      <guid isPermaLink="true">https://nosus.foo/blog/one-time-download-link-dropbox-onedrive-s3</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Guide</category>
+      <description>No. Dropbox, OneDrive and Amazon S3 can each end a link on a date, and Dropbox and OneDrive can also add a password or block downloads (with plan or account limits), but their help pages, read on 13 December 2026, describe no setting that stops a link after one download. AWS says a presigned URL can be used multiple times until it expires. For a file that should be gone after one download, send it through a one-time link instead.</description>
+    </item>
+    <item>
+      <title>Self-Destructing Text Messages on iPhone and Android</title>
+      <link>https://nosus.foo/blog/self-destructing-text-messages-iphone-android/</link>
+      <!-- The guid stays slash-free so readers do not show every post again. -->
+      <guid isPermaLink="true">https://nosus.foo/blog/self-destructing-text-messages-iphone-android</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Guide</category>
+      <description>Not in the built-in apps. Apple's Messages guide and Google's Messages help, read on 13 December 2026, describe no self-destruct timer for texts. An iPhone can unsend an iMessage for 2 minutes and edit it for 15; Google Messages can edit a sent text for 15 minutes. Neither page describes deleting an SMS from the other person's phone. For something that must disappear, put it in a note that opens once and send the link.</description>
+    </item>
+    <item>
+      <title>Send a Photo That Disappears: iPhone, Android, Messenger</title>
+      <link>https://nosus.foo/blog/send-disappearing-photo-iphone-imessage/</link>
+      <!-- The guid stays slash-free so readers do not show every post again. -->
+      <guid isPermaLink="true">https://nosus.foo/blog/send-disappearing-photo-iphone-imessage</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Guide</category>
+      <description>Not in iMessage or Google Messages: Apple's Messages guide and Google's Messages help, read on 13 December 2026, describe no view-once or disappearing photo. Four other apps do: WhatsApp (view once), Instagram (View once in a chat), Messenger (View once in the app, still rolling out) and Telegram (View Once in one-on-one chats). For the iPhone Messages app, send a one-time link to the photo instead.</description>
+    </item>
+    <item>
+      <title>Telegram Self-Destruct Photo: Can It Be Saved or Screenshot?</title>
+      <link>https://nosus.foo/blog/telegram-self-destruct-photo-save-screenshot/</link>
+      <!-- The guid stays slash-free so readers do not show every post again. -->
+      <guid isPermaLink="true">https://nosus.foo/blog/telegram-self-destruct-photo-save-screenshot</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Explainer</category>
+      <description>Telegram's announcement says saving and taking screenshots will not work for view-once media, as for all self-destructing media. Its FAQ is more careful: it says it will try to send a notification if a screenshot is taken, and that there is no bulletproof way of detecting screenshots on certain systems. Another device pointed at the screen still works. Telegram Premium users can also switch on Disable Sharing in a one-to-one chat.</description>
+    </item>
+    <item>
+      <title>WhatsApp View Once Photo Recovery: What Is Possible</title>
+      <link>https://nosus.foo/blog/whatsapp-view-once-photo-recovery/</link>
+      <!-- The guid stays slash-free so readers do not show every post again. -->
+      <guid isPermaLink="true">https://nosus.foo/blog/whatsapp-view-once-photo-recovery</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <category>Explainer</category>
+      <description>Once a WhatsApp view once photo has been opened, it cannot be recovered: WhatsApp says it disappears from the chat once opened, is not saved to the gallery and is not included in a backup made after it was opened. The one case WhatsApp describes is a photo that was still unopened when a backup was made, which can be restored from that backup. An unopened photo also expires from the chat 14 days after it was sent. The page we read describes no recovery tool.</description>
+    </item>
+    <item>
       <title>Is It Safe to Share Your PAN Card? When to Say Yes, and How</title>
       <link>https://nosus.foo/blog/is-it-safe-to-share-pan-card/</link>
       <!-- The guid stays slash-free so readers do not show every post again. -->
