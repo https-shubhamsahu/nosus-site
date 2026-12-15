@@ -97,6 +97,7 @@ Web app (any phone or computer, iPhone included): https://app.nosus.foo/. Native
 
 ## Blog articles
 
+- [Screenshot View Once: Instagram, Telegram, Messenger, Signal](https://nosus.foo/blog/view-once-screenshot-instagram-telegram-messenger-signal/)
 - [One-Time Download Link in Dropbox, OneDrive and S3](https://nosus.foo/blog/one-time-download-link-dropbox-onedrive-s3/)
 - [Self-Destructing Text Messages on iPhone and Android](https://nosus.foo/blog/self-destructing-text-messages-iphone-android/)
 - [Send a Photo That Disappears: iPhone, Android, Messenger](https://nosus.foo/blog/send-disappearing-photo-iphone-imessage/)
@@ -120,7 +121,6 @@ Web app (any phone or computer, iPhone included): https://app.nosus.foo/. Native
 - [Logged In on a Public Computer? Sign Out of Google Remotely](https://nosus.foo/blog/logged-in-on-public-computer-what-to-do/)
 - [Masked Aadhaar vs Photocopy: Meaning, Download and Password](https://nosus.foo/blog/masked-aadhaar-vs-photocopy/)
 - [One-Time Download Link in Google Drive? What Actually Works](https://nosus.foo/blog/one-time-download-link-google-drive/)
-- [Screenshot View Once: Instagram, Telegram, Messenger, Signal](https://nosus.foo/blog/view-once-screenshot-instagram-telegram-messenger-signal/)
 - [Self-Destructing Email in Gmail, Outlook and Proton Mail](https://nosus.foo/blog/self-destructing-email-gmail-outlook/)
 - [How to Send a PDF Securely: Gmail, Outlook and Free Options](https://nosus.foo/blog/how-to-send-a-pdf-securely/)
 - [Is Privnote Safe? Reasonably, on the Real Site. Avoid Fakes](https://nosus.foo/blog/is-privnote-safe/)

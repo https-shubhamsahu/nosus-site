@@ -6,7 +6,16 @@
     <description>Privacy guides and news: sharing documents, passwords and IDs safely, borrowed computers, and what changed this week.</description>
     <language>en</language>
     <atom:link href="https://nosus.foo/blog/feed.xml" rel="self" type="application/rss+xml" />
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 GMT</lastBuildDate>
+    <item>
+      <title>Screenshot View Once: Instagram, Telegram, Messenger, Signal</title>
+      <link>https://nosus.foo/blog/view-once-screenshot-instagram-telegram-messenger-signal/</link>
+      <!-- The guid stays slash-free so readers do not show every post again. -->
+      <guid isPermaLink="true">https://nosus.foo/blog/view-once-screenshot-instagram-telegram-messenger-signal</guid>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
+      <category>Comparison</category>
+      <description>It depends on the app. WhatsApp and Messenger say a view once photo or video can't be screenshotted or screen-recorded, and Telegram says screenshots don't work on its self-destructing media. Instagram's own help pages contradict each other, and Signal doesn't say. In every app, a second phone's camera still works.</description>
+    </item>
     <item>
       <title>One-Time Download Link in Dropbox, OneDrive and S3</title>
       <link>https://nosus.foo/blog/one-time-download-link-dropbox-onedrive-s3/</link>
@@ -213,15 +222,6 @@
       <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
       <category>Guide</category>
       <description>No. Google Drive's sharing help, checked on 23 October 2026, describes no link that stops working after one open or one download. Drive can limit a file to named people, end a person's access on a date (work and school accounts only) and hide download, print and copy for viewers. For a file that should be gone after one download, send it through a one-time link instead.</description>
-    </item>
-    <item>
-      <title>Screenshot View Once: Instagram, Telegram, Messenger, Signal</title>
-      <link>https://nosus.foo/blog/view-once-screenshot-instagram-telegram-messenger-signal/</link>
-      <!-- The guid stays slash-free so readers do not show every post again. -->
-      <guid isPermaLink="true">https://nosus.foo/blog/view-once-screenshot-instagram-telegram-messenger-signal</guid>
-      <pubDate>Fri, 23 Oct 2026 00:00:00 GMT</pubDate>
-      <category>Comparison</category>
-      <description>It depends on the app. WhatsApp and Messenger say a view once photo or video can't be screenshotted or screen-recorded, and Telegram says screenshots don't work on its self-destructing media. Instagram's own help pages contradict each other, and Signal doesn't say. In every app, a second phone's camera still works.</description>
     </item>
     <item>
       <title>Self-Destructing Email in Gmail, Outlook and Proton Mail</title>

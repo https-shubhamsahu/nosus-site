@@ -420,8 +420,12 @@
 </url>
 <url>
 <loc>https://nosus.foo/blog/</loc>
-<lastmod>2026-12-13</lastmod>
+<lastmod>2026-12-14</lastmod>
 <changefreq>weekly</changefreq>
+</url>
+<url>
+<loc>https://nosus.foo/blog/view-once-screenshot-instagram-telegram-messenger-signal/</loc>
+<lastmod>2026-12-14</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/blog/one-time-download-link-dropbox-onedrive-s3/</loc>
@@ -525,10 +529,6 @@
 </url>
 <url>
 <loc>https://nosus.foo/blog/one-time-download-link-google-drive/</loc>
-<lastmod>2026-10-23</lastmod>
-</url>
-<url>
-<loc>https://nosus.foo/blog/view-once-screenshot-instagram-telegram-messenger-signal/</loc>
 <lastmod>2026-10-23</lastmod>
 </url>
 <url>
