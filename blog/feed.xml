@@ -86,7 +86,7 @@
       <guid isPermaLink="true">https://nosus.foo/blog/how-to-share-aadhaar-copy-safely</guid>
       <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
       <category>Guide</category>
-      <description>Don't hand over a plain, full-number photocopy. In December 2026 the safer options are UIDAI's new Aadhaar app, which shares only the fields a QR request asks for, a masked e-Aadhaar that shows just the last four digits, an offline e-KYC file, or DigiLocker. Mark any copy you do give with its purpose and date, then lock your biometrics and check your authentication history.</description>
+      <description>Don't hand over a plain, full-number photocopy. In December 2026 the safer options are UIDAI's new Aadhaar app, which shares only the fields a QR request asks for, a masked e-Aadhaar that shows just the last four digits, an offline e-KYC file, or DigiLocker. Mark any copy you do give with its purpose and date, then lock your biometrics and check your authentication history. If someone insists on a soft copy, a NO SUS watermarked link puts the email address the viewer typed across the document and lets you revoke the link to stop new opens, but it isn't end-to-end encrypted and can't take back a copy they saved.</description>
     </item>
     <item>
       <title>DPDP Act Checklist for Small Businesses in India (2027)</title>
@@ -104,7 +104,7 @@
       <guid isPermaLink="true">https://nosus.foo/blog/self-destructing-note-tools-compared</guid>
       <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
       <category>Comparison</category>
-      <description>The closest Privnote alternatives are Yopass and PrivateBin: like Privnote, they encrypt your note in the browser and need no account, and unlike Privnote, they are open source. Onetime Secret encrypts on its own server but is open source and ad-free. Bitwarden Send gives the most control over expiry and views and handles files up to 500 MB, but the sender needs an account, and Premium for files. For a single password, any browser-encrypting tool works.</description>
+      <description>The closest Privnote alternatives are Yopass and PrivateBin: like Privnote, they encrypt your note in the browser and need no account, and unlike Privnote, they are open source. Onetime Secret encrypts on its own server but is open source and ad-free. Bitwarden Send gives the most control over expiry and views and handles files up to 500 MB, but the sender needs an account, and Premium for files. NO SUS Burn, our own tool, encrypts in the browser and sends notes or up to 50 MB of files with no account, but it isn't open source. For a single password, any browser-encrypting tool works.</description>
     </item>
     <item>
       <title>Best File Sharing Sites Without Login: 9 Compared (2026)</title>
@@ -176,7 +176,7 @@
       <guid isPermaLink="true">https://nosus.foo/blog/how-to-send-a-password-securely</guid>
       <pubDate>Mon, 12 Oct 2026 00:00:00 GMT</pubDate>
       <category>Guide</category>
-      <description>Don't paste a password, Wi-Fi key or API key into WhatsApp, email or Slack, where it stays in chat history and backups. For access someone needs long term, use a password manager's sharing feature; for a one-off, send an expiring one-time link and give its password over a different channel. OTPs and your UPI PIN should never be sent to anyone.</description>
+      <description>Don't paste a password, Wi-Fi key or API key into WhatsApp, email or Slack, where it stays in chat history and backups. For access someone needs long term, use a password manager's sharing feature; for a one-off, send an expiring one-time link and give its password over a different channel. NO SUS Burn, our own tool, makes a one-time link with no account, but it has no link password, so whoever opens the link first sees the secret. OTPs and your UPI PIN should never be sent to anyone.</description>
     </item>
     <item>
       <title>Can Someone Misuse Your Aadhar Card Xerox? What a Copy Can Do</title>
@@ -248,7 +248,7 @@
       <guid isPermaLink="true">https://nosus.foo/blog/is-privnote-safe</guid>
       <pubDate>Fri, 16 Oct 2026 00:00:00 GMT</pubDate>
       <category>Explainer</category>
-      <description>Privnote is reasonably safe for a one-off note if you are on the real site. Its privacy policy says the link, which holds the decryption key, is generated in your browser and never sent to Privnote, so it cannot read notes. The practical risks are lookalike phishing sites, someone else opening your link first, and the reader copying the note. Type privnote.com yourself.</description>
+      <description>Privnote is reasonably safe for a one-off note if you are on the real site. Its privacy policy says the link, which holds the decryption key, is generated in your browser and never sent to Privnote, so it cannot read notes. The practical risks are lookalike phishing sites, someone else opening your link first, and the reader copying the note. Type privnote.com yourself. To send files too, NO SUS Burn, our own tool, takes up to 50 MB with no account and opens once; there too, whoever opens the link first uses it up.</description>
     </item>
     <item>
       <title>Telegram Secret Chat vs WhatsApp Disappearing Messages: What's Safe?</title>
