@@ -63,7 +63,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/id-misuse/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/id-misuse/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/id-misuse/" />
-<lastmod>2026-11-09</lastmod>
+<lastmod>2026-12-16</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -71,7 +71,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/id-misuse/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/id-misuse/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/id-misuse/" />
-<lastmod>2026-11-09</lastmod>
+<lastmod>2026-12-16</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -79,7 +79,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/scammed/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/scammed/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/scammed/" />
-<lastmod>2026-11-09</lastmod>
+<lastmod>2026-12-17</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -87,7 +87,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/scammed/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/scammed/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/scammed/" />
-<lastmod>2026-11-09</lastmod>
+<lastmod>2026-12-17</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -95,7 +95,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/delete-me/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/delete-me/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/delete-me/" />
-<lastmod>2026-11-09</lastmod>
+<lastmod>2026-12-16</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -103,7 +103,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/delete-me/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/delete-me/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/delete-me/" />
-<lastmod>2026-11-09</lastmod>
+<lastmod>2026-12-16</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -414,7 +414,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/" />
-<lastmod>2026-12-13</lastmod>
+<lastmod>2026-12-17</lastmod>
 <priority>0.6</priority>
 </url>
 <url>
@@ -696,7 +696,7 @@
 </url>
 <url>
 <loc>https://nosus.foo/privacy.html</loc>
-<lastmod>2026-12-13</lastmod>
+<lastmod>2026-12-17</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/terms.html</loc>
