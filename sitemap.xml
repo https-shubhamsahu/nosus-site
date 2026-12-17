@@ -200,6 +200,11 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://nosus.foo/send-file-with-code/</loc>
+<lastmod>2026-12-17</lastmod>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://nosus.foo/send-password-securely/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/send-password-securely/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/send-password-securely/" />

@@ -35,6 +35,7 @@ Web app (any phone or computer, iPhone included): https://app.nosus.foo/. Native
 - [Dynamic Watermark PDF: Stamp Each Viewer's Email](https://nosus.foo/watermark-pdf-viewer-email/)
 - [One-Time Link Generator: Free, No Account, Encrypted](https://nosus.foo/one-time-link/)
 - [Send Files Without Login or Sign-Up: Free, Encrypted](https://nosus.foo/send-file-without-login/)
+- [Send a File With a 6-Digit Code: No Link, No Login](https://nosus.foo/send-file-with-code/)
 - [One-Time Password Link: Send a Password Securely, Free](https://nosus.foo/send-password-securely/)
 - [How to Send a View Once Photo on Any App (2026)](https://nosus.foo/send-view-once-photo/)
 - [Send a View Once Photo on Discord: What Works Instead](https://nosus.foo/send-view-once-photo-discord/)
