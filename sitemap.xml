@@ -223,6 +223,11 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://nosus.foo/send-view-once-photo-x-twitter/</loc>
+<lastmod>2026-12-23</lastmod>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://nosus.foo/send-pdf-that-opens-once/</loc>
 <lastmod>2026-12-13</lastmod>
 <priority>0.8</priority>

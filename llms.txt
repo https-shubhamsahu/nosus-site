@@ -39,6 +39,7 @@ Web app (any phone or computer, iPhone included): https://app.nosus.foo/. Native
 - [One-Time Password Link: Send a Password Securely, Free](https://nosus.foo/send-password-securely/)
 - [How to Send a View Once Photo on Any App (2026)](https://nosus.foo/send-view-once-photo/)
 - [Send a View Once Photo on Discord: What Works Instead](https://nosus.foo/send-view-once-photo-discord/)
+- [Can You Send a View Once Photo on X (Twitter)?](https://nosus.foo/send-view-once-photo-x-twitter/)
 - [Send a PDF That Opens Once: Self-Destructing PDF Link](https://nosus.foo/send-pdf-that-opens-once/)
 - [Privnote for Photos: A One-Time View Photo Link](https://nosus.foo/one-time-view-photo-link/)
 - [How to Track Who Opened Your PDF (and When)](https://nosus.foo/track-who-opened-pdf/)
