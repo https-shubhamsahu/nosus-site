@@ -8,38 +8,38 @@
 <image:image>
 <image:loc>https://nosus.foo/founder.webp</image:loc>
 </image:image>
-<lastmod>2026-12-13</lastmod>
+<lastmod>2026-12-28</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
 <url>
 <loc>https://nosus.foo/guides/</loc>
-<lastmod>2026-11-28</lastmod>
+<lastmod>2026-12-28</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/alternatives/</loc>
-<lastmod>2026-12-13</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
 <loc>https://nosus.foo/security/</loc>
-<lastmod>2026-11-28</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://nosus.foo/teams/</loc>
-<lastmod>2026-12-06</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://nosus.foo/about/</loc>
-<lastmod>2026-12-12</lastmod>
+<lastmod>2026-12-28</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.4</priority>
 </url>
 <url>
 <loc>https://nosus.foo/press/</loc>
-<lastmod>2026-11-28</lastmod>
+<lastmod>2026-12-28</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.4</priority>
 </url>
@@ -50,12 +50,12 @@
 </url>
 <url>
 <loc>https://nosus.foo/mask-aadhaar-copy/</loc>
-<lastmod>2026-11-01</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.7</priority>
 </url>
 <url>
 <loc>https://nosus.foo/play/</loc>
-<lastmod>2026-11-06</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.7</priority>
 </url>
 <url>
@@ -63,7 +63,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/id-misuse/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/id-misuse/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/id-misuse/" />
-<lastmod>2026-12-16</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -71,7 +71,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/id-misuse/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/id-misuse/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/id-misuse/" />
-<lastmod>2026-12-16</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -79,7 +79,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/scammed/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/scammed/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/scammed/" />
-<lastmod>2026-12-17</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -87,7 +87,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/scammed/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/scammed/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/scammed/" />
-<lastmod>2026-12-17</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -95,7 +95,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/delete-me/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/delete-me/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/delete-me/" />
-<lastmod>2026-12-16</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -103,7 +103,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/delete-me/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/delete-me/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/delete-me/" />
-<lastmod>2026-12-16</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.8</priority>
 </url>
 <url>
@@ -419,7 +419,7 @@
 <xhtml:link rel="alternate" hreflang="en" href="https://nosus.foo/" />
 <xhtml:link rel="alternate" hreflang="hi" href="https://nosus.foo/hi/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/" />
-<lastmod>2026-12-17</lastmod>
+<lastmod>2026-12-28</lastmod>
 <priority>0.6</priority>
 </url>
 <url>
@@ -430,7 +430,7 @@
 </url>
 <url>
 <loc>https://nosus.foo/blog/</loc>
-<lastmod>2026-12-14</lastmod>
+<lastmod>2026-12-28</lastmod>
 <changefreq>weekly</changefreq>
 </url>
 <url>
