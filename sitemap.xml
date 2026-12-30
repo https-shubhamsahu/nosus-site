@@ -8,7 +8,7 @@
 <image:image>
 <image:loc>https://nosus.foo/founder.webp</image:loc>
 </image:image>
-<lastmod>2026-12-28</lastmod>
+<lastmod>2026-12-30</lastmod>
 <changefreq>weekly</changefreq>
 <priority>1</priority>
 </url>
@@ -664,6 +664,14 @@
 <lastmod>2026-11-08</lastmod>
 </url>
 <url>
+<loc>https://nosus.foo/pt/link-de-visualizacao-unica/</loc>
+<lastmod>2026-12-30</lastmod>
+</url>
+<url>
+<loc>https://nosus.foo/pt/pdf-visualizacao-unica-whatsapp/</loc>
+<lastmod>2026-12-30</lastmod>
+</url>
+<url>
 <loc>https://nosus.foo/pt/tabela-print-visualizacao-unica/</loc>
 <lastmod>2026-12-13</lastmod>
 </url>
@@ -676,6 +684,10 @@
 <xhtml:link rel="alternate" hreflang="es" href="https://nosus.foo/es/ver-una-vez-whatsapp-captura/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://nosus.foo/blog/can-whatsapp-view-once-be-screenshotted-or-saved/" />
 <lastmod>2026-11-08</lastmod>
+</url>
+<url>
+<loc>https://nosus.foo/id/kirim-file-sekali-lihat/</loc>
+<lastmod>2026-12-30</lastmod>
 </url>
 <url>
 <loc>https://nosus.foo/id/video-sekali-lihat-whatsapp/</loc>
