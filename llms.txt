@@ -25,6 +25,7 @@ Web app (any phone or computer, iPhone included): https://app.nosus.foo/. Native
 
 - [NO SUS for Teams: Send Client Documents Securely](https://nosus.foo/teams/)
 - [About NO SUS: who makes it and how to reach us](https://nosus.foo/about/)
+- [Funny 2026 Awards for Your Friend Group, by Nox](https://nosus.foo/awards/)
 - [Get Past Nox: Leave a Friend a Guarded Message](https://nosus.foo/nox/)
 - [How to Find Who Leaked My Document: One Copy per Reader](https://nosus.foo/find-who-leaked-a-document/)
 - [Print a Document at a Xerox Shop Without Logging In](https://nosus.foo/print-without-login/)
