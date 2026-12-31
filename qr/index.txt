@@ -1,10 +1,10 @@
 1:"$Sreact.fragment"
-f:"/_next/static/chunks/0akgq2qiq2mui.js"
+f:"/_next/static/chunks/3k-ddneak09vo.js"
 10:I[68027,["$f"],"default",1]
-:HL["/_next/static/chunks/2_00p7_qz_e6m.css","style"]
+:HL["/_next/static/chunks/3h5rasuf5lgqa.css","style"]
 :HL["/_next/static/media/5f7025a340c0f0da-s.p.27fa3ydrbgk29.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/c0680f1bdb3a2e90-s.p.1gsd1jahc5dg_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-2:Tbd8,(function(w,token,ga,cl){try{
+2:Tbdd,(function(w,token,ga,cl){try{
 var APP="https://app.nosus.foo";
 function appTarget(){
 var l=w.location,h=l.hash||"",p=l.pathname||"/",s=l.search||"";
@@ -33,7 +33,7 @@ handoff(next);
 }
 w.addEventListener("popstate",keyArrived);
 w.addEventListener("hashchange",keyArrived);
-if(/^\/(go|to|receive)(?:\.html)?(?:\/.*)?$/.test(w.location.pathname||"/"))return;
+if(/^\/(go|to|chat|receive)(?:\.html)?(?:\/.*)?$/.test(w.location.pathname||"/"))return;
 var host=(w.location.hostname||"").toLowerCase();
 if(/\.nosus\.foo$/.test(host)&&!/^(www\.)?nosus\.foo$/.test(host))return;
 var h=w.location.hash||"";
@@ -81,7 +81,7 @@ d.head.appendChild(sc);
 }catch(e){}})(window,"a55650161a204c4eb063047566b2fc0e","G-VW75E3R383","ze1pf8hmdh");b:X
 c:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$Ld","p":false,"v":null}}]]
 9:[["children",{"s":"qr","h":512,"d":{"r":"$La","p":false,"v":"$b"},"c":"$Qc"}]]
-0:{"P":null,"c":["","qr",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2_00p7_qz_e6m.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/0akgq2qiq2mui.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"LINzvG_variable VNkuCW_variable rJAfdG_variable SSBbPG_variable DGAtRW_variable J752YG_variable h-full antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://akfghnaxkcvqiheknuyw.supabase.co","crossOrigin":"anonymous"}],["$","link",null,{"rel":"dns-prefetch","href":"https://akfghnaxkcvqiheknuyw.supabase.co"}]]}],["$","body",null,{"className":"min-h-full flex flex-col bg-background text-foreground","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5","$L6","$L7","$L8"]}]]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":"$Le","p":false,"v":null}},"m":"$undefined","G":["$10",["$L11"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"XdgJFFDSg4et-Tv4jL3tI"}
+0:{"P":null,"c":["","qr",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3h5rasuf5lgqa.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/3k-ddneak09vo.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"en","className":"LINzvG_variable VNkuCW_variable rJAfdG_variable SSBbPG_variable DGAtRW_variable J752YG_variable h-full antialiased","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","link",null,{"rel":"preconnect","href":"https://akfghnaxkcvqiheknuyw.supabase.co","crossOrigin":"anonymous"}],["$","link",null,{"rel":"dns-prefetch","href":"https://akfghnaxkcvqiheknuyw.supabase.co"}]]}],["$","body",null,{"className":"min-h-full flex flex-col bg-background text-foreground","children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$2"}}],"$L3","$L4","$L5","$L6","$L7","$L8"]}]]}]]}],"p":false,"v":null},"c":"$Q9"},"h":{"r":"$Le","p":false,"v":null}},"m":"$undefined","G":["$10",["$L11"]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"3m2GN2o3P4qB0FuZuQ6r8"}
 13:I[39756,["$f"],"default"]
 14:I[37457,["$f"],"default"]
 15:"/_next/static/chunks/3zt_16xndew4w.js"
@@ -103,7 +103,7 @@ c:[["children",{"s":"__PAGE__","h":512,"d":{"r":"$Ld","p":false,"v":null}}]]
 a:["$","$1","c",{"children":[null,["$","$L13",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L14",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}]
 d:["$","$1","c",{"children":[["$","main",null,{"lang":"hi-Latn","className":"mx-auto flex w-full max-w-xl flex-1 flex-col px-6 py-20","children":[["$","h1",null,{"className":"text-3xl font-semibold tracking-tight sm:text-4xl","children":"Tumne abhi ek anjaan QR scan kiya. Scammer ka hota toh?"}],["$","p",null,{"className":"mt-6 text-lg","children":"Ye QR Nox ne reel mein lagaya tha, isliye bas ye page khula. Paise nahi gaye, koi app install nahi hua, kuch nahi hua."}],["$","p",null,{"className":"mt-4 text-muted-foreground","children":"Scammer ka QR bhi bilkul aisa hi dikhta hai. Farak tab padta hai jab agla screen aapse kuch maangta hai."}],["$","h2",null,{"className":"mt-12 text-xl font-semibold","children":"Agli baar scan karne se pehle"}],["$","ol",null,{"className":"mt-4 list-decimal space-y-4 pl-5","children":[["$","li","0",{"children":"Paise lene ke liye na QR scan karna padta hai, na UPI PIN daalna. PhonePe ne 29 October 2026 ko yahi warning di thi. Koi bole \"refund ke liye scan karo aur PIN daalo\", toh asal mein aap use paise bhej rahe ho."}],["$","li","1",{"children":"Dukaan pe pay karne se pehle app mein naam padho. January 2025 mein Khajuraho ki 10 se 12 dukaanon ke QR ek raat mein badal diye gaye the. Naam dukaandaar se confirm karo."}],["$","li","2",{"children":"QR se koi website khule aur password, OTP ya app install maange, toh wahin ruk jao."}]]}],["$","p",null,{"className":"mt-10 rounded-lg border border-border p-4","children":["Paise chale gaye? Turant bank ko batao, ",["$","strong",null,{"children":"1930"}]," pe call karo ya"," ",["$","a",null,{"href":"https://cybercrime.gov.in","rel":"noopener noreferrer","className":"underline underline-offset-4","children":"cybercrime.gov.in"}]," ","pe report karo."]}],["$","p",null,{"className":"mt-10","children":["$","a",null,{"href":"https://play.google.com/store/apps/details?id=foo.nosus.app&referrer=utm_source%3Dnosus.foo%26utm_campaign%3Dqr-reel","rel":"noopener noreferrer","className":"inline-flex min-h-11 items-center underline underline-offset-4","children":"NO SUS app, Play Store pe free"}]}],["$","p",null,{"className":"mt-12 text-sm text-muted-foreground","children":["Sources:"," ",["$","a",null,{"href":"https://telanganatoday.com/phonepe-warns-users-against-diwali-qr-code-scams-shares-safety-tips","rel":"noopener noreferrer","className":"underline underline-offset-4","children":"PhonePe warning, Telangana Today, 29 Oct 2026"}],";"," ",["$","a",null,{"href":"https://www.deccanherald.com/india/madhya-pradesh/qr-code-scam-fraudsters-swap-scanners-overnight-with-fake-ones-in-mps-khajuraho-3352633","rel":"noopener noreferrer","className":"underline underline-offset-4","children":"Khajuraho QR swap, Deccan Herald, 14 Jan 2025"}],"."]}]]}],null,["$","$L19",null,{"children":["$","$1a",null,{"name":"Next.MetadataOutlet","children":"$@1b"}]}]]}]
 e:["$","$1","h",{"children":[null,["$","$L1d",null,{"children":"$L1e"}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1a",null,{"name":"Next.Metadata","children":"$L21"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}]
-11:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2_00p7_qz_e6m.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
+11:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/3h5rasuf5lgqa.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]
 b:C
 1e:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0a0a0a"}]]
 22:I[27201,["$f"],"IconMark"]
