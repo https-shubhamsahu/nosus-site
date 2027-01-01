@@ -91,14 +91,17 @@ Web app (any phone or computer, iPhone included): https://app.nosus.foo/. Native
 ## Other languages (Português, Bahasa Indonesia, Español)
 
 - [Como enviar foto de visualização única em qualquer app](https://nosus.foo/pt/como-enviar-foto-visualizacao-unica/)
+- [Foto de visualização única no Discord: mande por link](https://nosus.foo/pt/foto-visualizacao-unica-discord/)
 - [Visualização única do WhatsApp: dá pra printar ou gravar?](https://nosus.foo/pt/foto-visualizacao-unica-whatsapp-print/)
 - [Como criar um link de visualização única grátis](https://nosus.foo/pt/link-de-visualizacao-unica/)
 - [PDF de visualização única no WhatsApp: como enviar](https://nosus.foo/pt/pdf-visualizacao-unica-whatsapp/)
 - [Tabela: quais apps bloqueiam print de visualização única](https://nosus.foo/pt/tabela-print-visualizacao-unica/)
+- [Foto Sekali Lihat di Discord: Kirim Pakai Link Sekali Buka](https://nosus.foo/id/foto-sekali-lihat-discord/)
 - [Foto Sekali Lihat WhatsApp Bisa Di-download atau Di-SS?](https://nosus.foo/id/foto-sekali-lihat-whatsapp/)
 - [Cara Kirim File Sekali Lihat di WA (PDF dan Dokumen)](https://nosus.foo/id/kirim-file-sekali-lihat/)
 - [Video Sekali Lihat WhatsApp: Bisa Disimpan atau Direkam?](https://nosus.foo/id/video-sekali-lihat-whatsapp/)
 - [Cómo enviar una foto de ver una vez en cualquier app](https://nosus.foo/es/como-enviar-foto-ver-una-vez/)
+- [Foto de ver una vez en Discord: envíala con un enlace](https://nosus.foo/es/foto-ver-una-vez-discord/)
 - [Tabla: qué apps bloquean la captura de ver una vez](https://nosus.foo/es/tabla-captura-ver-una-vez/)
 - [¿Se puede hacer captura de "ver una vez" en WhatsApp?](https://nosus.foo/es/ver-una-vez-whatsapp-captura/)
 
